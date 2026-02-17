@@ -1,0 +1,5 @@
+{
+  "name": "CronoSwim Manager",
+  "description": "Applicazione per la gestione e convocazione dei team di cronometristi per manifestazioni di nuoto, con generazione di statini e suggerimenti intelligenti.",
+  "requestFramePermissions": []
+}
